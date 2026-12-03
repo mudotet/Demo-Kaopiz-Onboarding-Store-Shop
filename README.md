@@ -1,24 +1,8 @@
-# README
+# Store Shop for Demo Kaopiz
+-> This project using rails framework for server and mysql for the database write test using Rspec
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+-> Authentication with jwt and authorization with role like admin and user
 
-Things you may want to cover:
+-> Basic CURD Product and User
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+=> Goals: to get familier with the technology and write test cases
