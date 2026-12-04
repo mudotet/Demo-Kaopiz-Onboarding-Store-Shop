@@ -991,6 +991,47 @@
       </library>
     </orderEntry>
     <orderEntry type="module-library">
+      <library name="diff-lcs (v1.6.2) [path][gem]" type="rubylib">
+        <properties>
+          <option name="additionalInfo">
+            <AdditionalInfo>
+              <option name="authors" value="N/A" />
+              <option name="email" value="N/A" />
+              <option name="homepage" value="N/A" />
+              <option name="summary" value="N/A" />
+            </AdditionalInfo>
+          </option>
+          <option name="fromPath" value="true" />
+          <option name="name" value="diff-lcs" />
+          <option name="requirePaths">
+            <list>
+              <option value="lib" />
+            </list>
+          </option>
+          <option name="url" value="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/diff-lcs-1.6.2" />
+          <option name="version" value="1.6.2" />
+        </properties>
+        <CLASSES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/diff-lcs-1.6.2/bin" />
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/diff-lcs-1.6.2/lib" />
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/diff-lcs-1.6.2/docs" />
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/diff-lcs-1.6.2/spec" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/diff-lcs-1.6.2/bin" />
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/diff-lcs-1.6.2/lib" />
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/diff-lcs-1.6.2/docs" />
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/diff-lcs-1.6.2/spec" />
+        </SOURCES>
+        <excluded>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/diff-lcs-1.6.2/bin" />
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/diff-lcs-1.6.2/docs" />
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/diff-lcs-1.6.2/spec" />
+        </excluded>
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
       <library name="dotenv (v3.2.0) [path][gem]" type="rubylib">
         <properties>
           <option name="additionalInfo">
@@ -1191,6 +1232,66 @@
         <JAVADOC />
         <SOURCES>
           <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/et-orbi-1.4.2/lib" />
+        </SOURCES>
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library name="factory_bot (v6.7.0) [path][gem]" type="rubylib">
+        <properties>
+          <option name="additionalInfo">
+            <AdditionalInfo>
+              <option name="authors" value="N/A" />
+              <option name="email" value="N/A" />
+              <option name="homepage" value="N/A" />
+              <option name="summary" value="N/A" />
+            </AdditionalInfo>
+          </option>
+          <option name="fromPath" value="true" />
+          <option name="name" value="factory_bot" />
+          <option name="requirePaths">
+            <list>
+              <option value="lib" />
+            </list>
+          </option>
+          <option name="url" value="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/factory_bot-6.7.0" />
+          <option name="version" value="6.7.0" />
+        </properties>
+        <CLASSES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/factory_bot-6.7.0/lib" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/factory_bot-6.7.0/lib" />
+        </SOURCES>
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library name="factory_bot_rails (v6.5.1) [path][gem]" type="rubylib">
+        <properties>
+          <option name="additionalInfo">
+            <AdditionalInfo>
+              <option name="authors" value="N/A" />
+              <option name="email" value="N/A" />
+              <option name="homepage" value="N/A" />
+              <option name="summary" value="N/A" />
+            </AdditionalInfo>
+          </option>
+          <option name="fromPath" value="true" />
+          <option name="name" value="factory_bot_rails" />
+          <option name="requirePaths">
+            <list>
+              <option value="lib" />
+            </list>
+          </option>
+          <option name="url" value="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/factory_bot_rails-6.5.1" />
+          <option name="version" value="6.5.1" />
+        </properties>
+        <CLASSES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/factory_bot_rails-6.5.1/lib" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/factory_bot_rails-6.5.1/lib" />
         </SOURCES>
       </library>
     </orderEntry>
@@ -1539,6 +1640,36 @@
         <excluded>
           <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/json-3.2.0/ext" />
         </excluded>
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library name="jwt (v3.3.2) [path][gem]" type="rubylib">
+        <properties>
+          <option name="additionalInfo">
+            <AdditionalInfo>
+              <option name="authors" value="N/A" />
+              <option name="email" value="N/A" />
+              <option name="homepage" value="N/A" />
+              <option name="summary" value="N/A" />
+            </AdditionalInfo>
+          </option>
+          <option name="fromPath" value="true" />
+          <option name="name" value="jwt" />
+          <option name="requirePaths">
+            <list>
+              <option value="lib" />
+            </list>
+          </option>
+          <option name="url" value="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/jwt-3.3.2" />
+          <option name="version" value="3.3.2" />
+        </properties>
+        <CLASSES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/jwt-3.3.2/lib" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/jwt-3.3.2/lib" />
+        </SOURCES>
       </library>
     </orderEntry>
     <orderEntry type="module-library">
@@ -3189,6 +3320,161 @@
         <excluded>
           <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rexml-3.4.4/doc" />
         </excluded>
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library name="rspec-core (v3.13.7) [path][gem]" type="rubylib">
+        <properties>
+          <option name="additionalInfo">
+            <AdditionalInfo>
+              <option name="authors" value="N/A" />
+              <option name="email" value="N/A" />
+              <option name="homepage" value="N/A" />
+              <option name="summary" value="N/A" />
+            </AdditionalInfo>
+          </option>
+          <option name="fromPath" value="true" />
+          <option name="name" value="rspec-core" />
+          <option name="requirePaths">
+            <list>
+              <option value="lib" />
+            </list>
+          </option>
+          <option name="url" value="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-core-3.13.7" />
+          <option name="version" value="3.13.7" />
+        </properties>
+        <CLASSES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-core-3.13.7/exe" />
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-core-3.13.7/lib" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-core-3.13.7/exe" />
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-core-3.13.7/lib" />
+        </SOURCES>
+        <excluded>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-core-3.13.7/exe" />
+        </excluded>
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library name="rspec-expectations (v3.13.6) [path][gem]" type="rubylib">
+        <properties>
+          <option name="additionalInfo">
+            <AdditionalInfo>
+              <option name="authors" value="N/A" />
+              <option name="email" value="N/A" />
+              <option name="homepage" value="N/A" />
+              <option name="summary" value="N/A" />
+            </AdditionalInfo>
+          </option>
+          <option name="fromPath" value="true" />
+          <option name="name" value="rspec-expectations" />
+          <option name="requirePaths">
+            <list>
+              <option value="lib" />
+            </list>
+          </option>
+          <option name="url" value="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-expectations-3.13.6" />
+          <option name="version" value="3.13.6" />
+        </properties>
+        <CLASSES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-expectations-3.13.6/lib" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-expectations-3.13.6/lib" />
+        </SOURCES>
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library name="rspec-mocks (v3.13.9) [path][gem]" type="rubylib">
+        <properties>
+          <option name="additionalInfo">
+            <AdditionalInfo>
+              <option name="authors" value="N/A" />
+              <option name="email" value="N/A" />
+              <option name="homepage" value="N/A" />
+              <option name="summary" value="N/A" />
+            </AdditionalInfo>
+          </option>
+          <option name="fromPath" value="true" />
+          <option name="name" value="rspec-mocks" />
+          <option name="requirePaths">
+            <list>
+              <option value="lib" />
+            </list>
+          </option>
+          <option name="url" value="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-mocks-3.13.9" />
+          <option name="version" value="3.13.9" />
+        </properties>
+        <CLASSES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-mocks-3.13.9/lib" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-mocks-3.13.9/lib" />
+        </SOURCES>
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library name="rspec-rails (v8.1.0) [path][gem]" type="rubylib">
+        <properties>
+          <option name="additionalInfo">
+            <AdditionalInfo>
+              <option name="authors" value="N/A" />
+              <option name="email" value="N/A" />
+              <option name="homepage" value="N/A" />
+              <option name="summary" value="N/A" />
+            </AdditionalInfo>
+          </option>
+          <option name="fromPath" value="true" />
+          <option name="name" value="rspec-rails" />
+          <option name="requirePaths">
+            <list>
+              <option value="lib" />
+            </list>
+          </option>
+          <option name="url" value="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-rails-8.1.0" />
+          <option name="version" value="8.1.0" />
+        </properties>
+        <CLASSES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-rails-8.1.0/lib" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-rails-8.1.0/lib" />
+        </SOURCES>
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library name="rspec-support (v3.13.8) [path][gem]" type="rubylib">
+        <properties>
+          <option name="additionalInfo">
+            <AdditionalInfo>
+              <option name="authors" value="N/A" />
+              <option name="email" value="N/A" />
+              <option name="homepage" value="N/A" />
+              <option name="summary" value="N/A" />
+            </AdditionalInfo>
+          </option>
+          <option name="fromPath" value="true" />
+          <option name="name" value="rspec-support" />
+          <option name="requirePaths">
+            <list>
+              <option value="lib" />
+            </list>
+          </option>
+          <option name="url" value="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-support-3.13.8" />
+          <option name="version" value="3.13.8" />
+        </properties>
+        <CLASSES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-support-3.13.8/lib" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$MODULE_DIR$/.bundle/gems/ruby/3.2.0/gems/rspec-support-3.13.8/lib" />
+        </SOURCES>
       </library>
     </orderEntry>
     <orderEntry type="module-library">
